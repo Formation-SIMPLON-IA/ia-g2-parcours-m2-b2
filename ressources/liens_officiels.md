@@ -37,4 +37,4 @@ Dernière vérification : 2026-06-10
 ## Git à deux
 
 - **GitHub — Co-authored commits** : <https://docs.github.com/fr/pull-requests/committing-changes-to-your-project/creating-and-editing-commits/creating-a-commit-with-multiple-authors>
-- **Atlassian — Pair programming** : <https://www.atlassian.com/agile/software-development/pair-programming>
+- **Martin Fowler — On Pair Programming** : <https://martinfowler.com/articles/on-pair-programming.html>
