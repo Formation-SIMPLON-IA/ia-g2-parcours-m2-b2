@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Données : les 2 CSV de départ sont reçus par Discord, déposés dans data/,
+# jamais commités. Ce que tu produis (rendu/<prenom>/audit_sample_anonymized.csv) se commite.
+data/*.csv
+data/*.parquet
+!data/.gitkeep
+
+# Modèles spaCy téléchargés
+*.tar.gz
+
+# Logs
+logs/
