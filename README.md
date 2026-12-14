@@ -151,7 +151,7 @@ L'ordre de mobilisation est dans [`ressources/README.md`](./ressources/README.md
 | 7 | Livrables individuels (test, CSV, notebook, `reflexion.md`) | | 1 h 15 |
 | 8 | Les 3 preuves dans `rendu/<prenom>/README.md`, PR, lien sur Simplonline | | 30 min |
 
-Séance 1 : étapes 1 à 3. Entre les deux séances : étapes 4 et 5. Séance 2 : étapes 6 à 8.
+Séance 1 : étapes 1 à 3. Séance 2 : étapes 4 à 8. Rien à faire entre les deux.
 
 Premiers gestes de l'étape 4 :
 

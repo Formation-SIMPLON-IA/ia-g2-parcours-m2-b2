@@ -6,8 +6,7 @@
 ## Organisation du brief
 
 - **Séance 1** : tâches 1 à 3, à deux (ou poste solo)
-- **Entre les deux séances** : tâches 4 et 5, individuelles
-- **Séance 2** : tâches 6 à 8, individuelles
+- **Séance 2** : tâches 4 à 8, individuelles
 
 ## Ordre de mobilisation
 

@@ -44,7 +44,7 @@
 | `hours_per_week` | int | 1 — 99 |
 | `native_country` | str | ⚠️ Sensible (40+ modalités) |
 | `income` (cible) | str | `<=50K`, `>50K` |
-| `manager_comments` | str | Texte libre **avec PII** — à anonymiser en async |
+| `manager_comments` | str | Texte libre **avec PII** — à anonymiser (séance 2) |
 
 **Résumé verdict éthique** :
 - DI le plus problématique : ...
