@@ -5,7 +5,7 @@ Les deux CSV de départ sont reçus par Discord, dans le fil du brief. Dépose-l
 - `adult_income_with_comments.csv`
 - `audit_sample.csv`
 
-Ils ne sont jamais commités (`.gitignore`). Dans une équipe de deux, chacun les dépose sur sa machine.
+Ils ne sont jamais commités (`.gitignore`).
 
 Vérification (depuis la racine du repo) :
 

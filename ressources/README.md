@@ -5,7 +5,7 @@
 
 ## Organisation du brief
 
-- **Séance 1** : tâches 1 à 3, à deux (ou poste solo)
+- **Séance 1** : tâches 1 à 3, individuelles, puis une confrontation écrite (~15 min, non évaluée)
 - **Séance 2** : tâches 4 à 8, individuelles
 
 ## Ordre de mobilisation
@@ -40,5 +40,4 @@ Toutes les URLs externes des mini-cours sont dans [`liens_officiels.md`](./liens
 
 1. Relis le mini-cours de ta tâche : « Exercice guidé » et « Pièges fréquents ».
 2. spaCy ne charge pas le modèle : relance `pip install -r requirements.txt` dans l'environnement activé.
-3. À deux, si vous bloquez tous les deux : posez la question dans le fil Discord du brief.
-4. Aide à l'oral ou par écrit dans le fil Discord du brief, au choix.
+3. Aide à l'oral ou par écrit dans le fil Discord du brief, au choix.

@@ -34,7 +34,7 @@ Dernière vérification : 2026-06-10
 
 - **UCI — Adult Income / Census** : <https://archive.ics.uci.edu/dataset/2/adult>
 
-## Git à deux
+## Git : branches et pull requests
 
 - **GitHub — Co-authored commits** : <https://docs.github.com/fr/pull-requests/committing-changes-to-your-project/creating-and-editing-commits/creating-a-commit-with-multiple-authors>
 - **Martin Fowler — On Pair Programming** : <https://martinfowler.com/articles/on-pair-programming.html>

@@ -2,9 +2,9 @@
 
 > Document accompagnant le dataset livré à Athéna RH.
 > **Modèle Gebru et al. (2018), 7 sections, 2 pages max.**
-> Auteur(s) en tête (poste solo : ton prénom).
+> Signe de ton prénom, en tête.
 
-**Auteurs** : <prénom1>, <prénom2>
+**Auteur** : <prénom>
 **Date** : <date>
 **Version** : v1.0.0
 
@@ -78,7 +78,7 @@
 
 ## 7. Maintenance
 
-- Mainteneur·euse(s) : <prénom1>, <prénom2> (poste solo : <prénom>)
+- Mainteneur·euse : <prénom>
 - Version : v1.0.0 — <date>
 - Signaler un problème : ...
 

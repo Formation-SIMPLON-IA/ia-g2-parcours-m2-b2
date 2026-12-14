@@ -145,7 +145,7 @@ hommes blancs — biais structurel majeur invisible en regardant `sex` et
 
 ## Exercice guidé
 
-À deux (ou seul·e), calcule :
+Calcule :
 
 1. DI sur **3 variables sensibles** : `sex`, `race`, `native_country`
    (agrégé en `USA`/`non-USA` pour simplifier)

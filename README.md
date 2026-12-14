@@ -1,16 +1,11 @@
 # M2-B2 — Squelette repo (Athéna RH — audit éthique + anonymisation)
 
-> **Repo template GitHub.** Une seule personne par équipe de deux clique sur
-> **« Use this template »** → **Create a new repository** → nomme le repo
-> `M2-B2-athena-<prenom1>-<prenom2>` sur son compte GitHub, puis invite l'autre
-> (Settings → Collaborators). Ne faites pas de fork.
-> Qui crée le repo : mettez-vous d'accord, à l'oral ou par écrit. À défaut,
-> c'est la personne dont le prénom vient en premier dans l'ordre alphabétique.
-> Les prénoms dans le nom du repo sont rangés par ordre alphabétique.
-> `<user>` = le compte GitHub de la personne qui a créé le repo.
-> Poste solo : `M2-B2-athena-<prenom>`, sans invitation.
+> **Repo template GitHub.** Clique sur **« Use this template »** →
+> **Create a new repository** → nomme le repo `M2-B2-athena-<prenom>` sur ton
+> compte GitHub. Pas de fork, pas d'invitation : un repo par personne.
 > Repo public, ou privé avec la formatrice invitée en lecture (son
 > identifiant GitHub est donné sur Simplonline).
+> `<user>` = ton compte GitHub.
 >
 > Dans ce README, `<prenom>` = ton prénom en minuscules, sans accent.
 
@@ -26,10 +21,9 @@ durées, les livrables et les critères. Ce README est ton tableau de bord.
 
 ```sh
 # 0. Clone le repo et crée ta branche
-#    (la personne invitée accepte d'abord l'invitation reçue par mail ;
-#     sans clé SSH, utilise l'adresse https://github.com/... du repo)
-git clone git@github.com:<user>/M2-B2-athena-<prenom1>-<prenom2>.git
-cd M2-B2-athena-<prenom1>-<prenom2>
+#    (sans clé SSH, utilise l'adresse https://github.com/... du repo)
+git clone git@github.com:<user>/M2-B2-athena-<prenom>.git
+cd M2-B2-athena-<prenom>
 git switch -c <prenom>
 
 # 1. Environnement virtuel Python 3.11 (dans ce repo, jamais partagé)
@@ -48,7 +42,7 @@ python -m pytest                                           # attendu : 2 passed 
 jupyter notebook notebooks/M2-B2_audit.ipynb               # le notebook s'ouvre
 ```
 
-Les deux CSV de départ sont reçus par Discord, dans le fil du brief : dépose-les dans `data/`, ils ne sont jamais commités (`.gitignore`). Dans une équipe de deux, chacun les dépose sur sa machine.
+Les deux CSV de départ sont reçus par Discord, dans le fil du brief : dépose-les dans `data/`, ils ne sont jamais commités (`.gitignore`).
 
 Fichiers attendus : `adult_income_with_comments.csv` (32 561 lignes) et `audit_sample.csv` (200 lignes). Tout le monde reçoit le **même** jeu (graine fixe), ce qui permet de comparer les résultats. Le `audit_sample_anonymized.csv` que tu produis dans `rendu/<prenom>/` se commite, lui.
 
@@ -60,8 +54,7 @@ Fichiers attendus : `adult_income_with_comments.csv` (32 561 lignes) et `audit_s
 
 ---
 
-## Travailler à deux (ou seul·e) — règles Git
-
+## Règles Git
 ```sh
 # Au quotidien, sur TA branche
 git switch <prenom>
@@ -70,23 +63,17 @@ git push -u origin <prenom>
 
 # Intégrer dans main : ouvre une Pull Request sur GitHub
 #   base = main  <-  compare = <prenom>   puis « Merge pull request »
-# (à deux, l'autre relit avant de merger ; poste solo : tu merges ta propre PR)
+# (tu merges ta propre PR)
 
-# Échange en séance 1 (avant la PR) : A pousse sa branche (`git push`).
-#   B récupère : `git fetch` puis `git merge origin/<prenomA>`.
-#   Poste solo : rien à faire.
-
-# Récupérer ce que l'autre a mergé (poste solo : ces trois lignes servent
-# seulement à mettre ta branche à jour avec `main`)
+# Remettre ta branche à jour avec main après le merge
 git switch main && git pull
 git switch <prenom> && git merge main
 git push
 # Refais ces trois lignes avant d'ouvrir chaque Pull Request.
 ```
-
 - Une PR vers `main` à la fin de la séance 1 et avant le rendu ; entre les deux, quand tu veux.
-- Tes livrables individuels vont dans **`rendu/<prenom>/`** : chacun a son dossier, donc pas de conflit.
-- Les fichiers communs (`notebooks/M2-B2_audit.ipynb`, `datasheet.md`) : **une seule personne modifie un fichier à la fois**. Qui tient quoi : mettez-vous d'accord, à l'oral ou par écrit. À deux, un fichier chacun. Poste solo : tu tiens les deux.
+- Tes livrables individuels vont dans **`rendu/<prenom>/`**.
+- Le notebook d'audit (`notebooks/M2-B2_audit.ipynb`) et `datasheet.md` sont à toi : signe-les de ton prénom (« Auteur : <prénom> »).
 - Ne commite jamais directement sur `main`.
 - Messages de commit : `type(scope): description`.
 - Si `git merge main` annonce un conflit : ouvre le fichier, garde ce qu'il faut entre `<<<<<<<` et `>>>>>>>`, supprime ces marqueurs, puis `git add <fichier> && git commit && git push`. Si tu bloques (ou si tu as commité sur `main` par erreur) : ne force rien, demande dans le fil Discord du brief.
@@ -96,14 +83,14 @@ git push
 ## Structure du repo
 
 ```
-M2-B2-athena-<prenom1>-<prenom2>/
+M2-B2-athena-<prenom>/
 ├── data/
 │   ├── adult_income_with_comments.csv     # reçu par Discord, non commité (32 561 lignes, 16 colonnes)
 │   └── audit_sample.csv                   # reçu par Discord, non commité (200 lignes)
 ├── notebooks/
-│   ├── M2-B2_audit.ipynb                  # commun : audit éthique (tâche 2)
+│   ├── M2-B2_audit.ipynb                  # ton audit éthique (tâche 2)
 │   └── M2-B2_llm_judge_TEMPLATE.ipynb     # facultatif, non évalué
-├── datasheet.md                           # commun : datasheet Gebru (tâche 3)
+├── datasheet.md                           # ta datasheet Gebru (tâche 3)
 ├── reflexion.md                           # gabarit : à copier dans rendu/<prenom>/
 ├── src/
 │   ├── anonymize.py                       # gabarit : à copier dans rendu/<prenom>/
@@ -144,6 +131,7 @@ L'ordre de mobilisation est dans [`ressources/README.md`](./ressources/README.md
 | 1 | Mise en route (repo, branche, environnement) | [`06_Git_binome`](./ressources/06_Git_binome_essentiel.md) | 15 min |
 | 2 | Audit éthique : DI sur `sex`, `race`, `native_country` + intersection `sex × race` | [`01_Audit_ethique`](./ressources/01_Audit_ethique_complet_essentiel.md) | 1 h 30 |
 | 3 | Datasheet Gebru, 7 sections, 2 pages max | [`02_Datasheet_Gebru`](./ressources/02_Datasheet_Gebru_complet_essentiel.md) | 30 min |
+| ↔ | Confrontation (non évaluée) : 3 lignes dans le fil Discord du brief, puis lecture des autres | | 15 min |
 | ✔ | PR vers `main` (fin de la séance 1) | | |
 | 4 | Exploration des PII dans `manager_comments` | | 1 h 15 |
 | 5 | Détection spaCy NER + regex, vérifiée sur ~10 exemples | [`03_spaCy_NER_PII`](./ressources/03_spaCy_NER_PII_essentiel.md) | 1 h |
@@ -151,7 +139,15 @@ L'ordre de mobilisation est dans [`ressources/README.md`](./ressources/README.md
 | 7 | Livrables individuels (test, CSV, notebook, `reflexion.md`) | | 1 h 15 |
 | 8 | Les 3 preuves dans `rendu/<prenom>/README.md`, PR, lien sur Simplonline | | 30 min |
 
-Séance 1 : étapes 1 à 3. Séance 2 : étapes 4 à 8. Rien à faire entre les deux.
+Séance 1 : étapes 1 à 3, puis la confrontation. Séance 2 : étapes 4 à 8. Rien à faire entre les deux.
+
+**Confrontation (fin de séance 1, ~15 min, non évaluée)** : dans le fil Discord du brief, poste 3 lignes :
+
+1. ton DI le plus problématique et ton verdict ;
+2. ta position sur `native_country` ;
+3. un « usage à éviter ».
+
+Puis lis les posts des autres et commente si tu veux, par écrit ou à l'oral. Ne dévoile aucune valeur de DI.
 
 Premiers gestes de l'étape 4 :
 
@@ -188,7 +184,7 @@ Compétences visées : **C2 — imiter** (renforcement) + **C3 — adapter** (re
 Checklist de rendu :
 
 - [ ] Tout est sur `main` (PR mergées), lien du repo déposé sur Simplonline
-- [ ] `notebooks/M2-B2_audit.ipynb` et `datasheet.md` complétés
+- [ ] `notebooks/M2-B2_audit.ipynb` et `datasheet.md` complétés et signés de ton prénom
 - [ ] `rendu/<prenom>/` contient les 6 fichiers listés plus haut
 - [ ] Les 3 preuves sont dans `rendu/<prenom>/README.md`
 

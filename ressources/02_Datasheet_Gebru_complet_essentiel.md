@@ -8,7 +8,7 @@
 Si tu as fait, en M2-B1 (facultatif), le premier jet de datasheet : c'était une **datasheet d'audit interne** (German Credit), 1 page,
 focus sur les choix techniques.
 
-En M2-B2 tu la fais **à deux (ou seul·e)** pour un dataset RH **plus sensible** :
+En M2-B2 tu la fais **en individuel** pour un dataset RH **plus sensible** :
 le `manager_comments` contient des **PII non maîtrisées**, le DPO Athéna RH
 en attend une lecture **stratégique** pour décider du go/no-go production.
 
@@ -18,23 +18,22 @@ Donc même structure (7 sections Gebru), mais :
   `manager_comments` + résumé du verdict éthique (DI principaux)
 - **Section 5 — Usages à éviter** : plus détaillée — quels usages déclencheraient
   une violation RGPD ?
-- **Signature** : « Auteurs : <prénom1>, <prénom2> » en haut (poste solo : ton prénom)
+- **Signature** : « Auteur : <prénom> » en haut
 
 **Différence clé vs M2-B1** :
 
 | Aspect | M2-B1 (Eckmühl) | M2-B2 (Athéna) |
 |---|---|---|
 | Format | 1 page | 2 pages max |
-| Auteur | Solo | Signée par les auteur·e·s |
+| Auteur | Solo | Solo, signée de ton prénom |
 | Sensibilité principale | Variables sensibles tabulaires | **PII textuelles** + variables sensibles tabulaires |
 | Verdict éthique | Inclus dans audit.md séparé | Résumé dans Composition |
 | Public | DPO Eckmühl (1 interlocuteur) | DPO Athéna + équipe légale RH |
 
 ## Concepts clés
 
-- **Signature** : mention « Auteurs : <prénom1>, <prénom2> » en première
-  ligne de la datasheet (facultatif : `Co-authored-by: <prénom> <email>`
-  dans le message de commit, cf. mini-cours 06).
+- **Signature** : mention « Auteur : <prénom> » en première
+  ligne de la datasheet.
 - **Section 2 enrichie** : tableau de schéma + signalement explicite des
   PII textuelles dans `manager_comments` + résumé chiffré du verdict
   éthique (DI principaux).
@@ -111,30 +110,30 @@ Auteur(s) + version + date + canal de signalement de problème.
 
 ## Exercice guidé
 
-À deux (ou seul·e), complétez **la section 2 (Composition)** de la datasheet Athéna à
-partir des résultats de votre notebook d'audit :
+Complète **la section 2 (Composition)** de la datasheet Athéna à
+partir des résultats de ton notebook d'audit :
 
-1. Listez les colonnes et leur type (numérique / catégorielle / texte libre).
-2. Marquez explicitement les **variables sensibles** (`sex`, `race`,
+1. Liste les colonnes et leur type (numérique / catégorielle / texte libre).
+2. Marque explicitement les **variables sensibles** (`sex`, `race`,
    `marital_status`, `native_country`) et la colonne à PII (`manager_comments`).
-3. Reportez le **résumé verdict éthique chiffré** (les 3 DI + l'intersection)
-   calculés dans votre notebook — pas des valeurs approximatives.
-4. Ajoutez une phrase « Usages à éviter » spécifique au contexte RH.
+3. Reporte le **résumé verdict éthique chiffré** (les 3 DI + l'intersection)
+   calculés dans ton notebook — pas des valeurs approximatives.
+4. Ajoute une phrase « Usages à éviter » spécifique au contexte RH.
 
 **Attendu** : une section *Composition* qu'un DPO non-technicien comprend en
-2 minutes, avec les chiffres exacts de votre audit (et non recopiés du
+2 minutes, avec les chiffres exacts de ton audit (et non recopiés du
 mini-cours).
 
 ## Pièges fréquents
 
 | Piège | Conséquence |
 |---|---|
-| Datasheet rédigée sans relecture de l'autre personne | Chiffres divergents entre la datasheet et le notebook |
+| Datasheet rédigée sans relire ses chiffres contre ton notebook | Chiffres divergents entre la datasheet et le notebook |
 | Section *Usages à éviter* trop générique | DPO décroche — sois spécifique au contexte RH |
 | Oublier de signaler la PII de `manager_comments` | **Faute grave** — c'est le risque #1 du dataset |
 | Datasheet de 4 pages | Trop verbeux — vise 2 pages dense, pas 4 vagues |
 | Pas de version + date | Impossible de tracer |
-| Sections rédigées dans le désordre sans relecture croisée | Incohérences (chiffres divergents entre sections) |
+| Sections rédigées dans le désordre sans relecture d'ensemble | Incohérences (chiffres divergents entre sections) |
 
 **Symptôme → cause probable** :
 
@@ -142,7 +141,6 @@ mini-cours).
 |---|---|
 | Le DPO te demande "et les emails dans les commentaires ?" | Section 2 ne signale pas la PII textuelle |
 | Le DPO te demande "vous avez fait l'anonymisation ?" | Section 4 ne mentionne pas que l'anonymisation est un travail individuel fait après l'audit |
-| Tu ne sais pas comment signer à deux | Écris « Auteurs : <prénom1>, <prénom2> » en tête du fichier ; `Co-authored-by:` est facultatif |
 | Datasheet de 5 pages | Trop de détails dans Composition — déplace le tableau de schéma en annexe ou retire les lignes redondantes |
 
 ## Pour aller plus loin
@@ -158,5 +156,6 @@ mini-cours).
 - [ ] La section 2 signale **explicitement** la PII de `manager_comments`
 - [ ] Le résumé du verdict éthique chiffré est dans la section 2
 - [ ] La section 5 donne ≥ 3 usages à éviter spécifiques RH
-- [ ] La datasheet porte « Auteurs : <prénom1>, <prénom2> » en tête (poste solo : ton prénom)
+- [ ] La datasheet porte « Auteur : <prénom> » en tête
+- [ ] J'ai relu les chiffres de la datasheet contre ceux de mon notebook
 - [ ] Lisible par un DPO non-technicien (Laurence Béthencourt)
